@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env
+.env.local
+
+# Keep the registry structure but ignore committed bundles by default.
+# Remove the line below if you want to commit bundles to the repo as a shared registry.
+bundles/

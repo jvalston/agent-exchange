@@ -1,0 +1,31 @@
+:root {
+  --bg:           #080d13;
+  --bg-panel:     #0d1520;
+  --bg-card:      #0a1118;
+  --border:       #1e2d45;
+  --accent:       #00d4ff;
+  --accent-dim:   #0096b3;
+  --accent-glow:  rgba(0, 212, 255, 0.06);
+  --green:        #00ff9d;
+  --yellow:       #ffd700;
+  --red:          #ff4444;
+  --purple:       #a855f7;
+  --text-primary:   #e8edf5;
+  --text-secondary: #8899aa;
+  --text-muted:     #4a5568;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background:  var(--bg);
+  color:       var(--text-primary);
+  font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+  font-size:   13px;
+  min-height:  100vh;
+}
+
+::-webkit-scrollbar               { width: 4px; height: 4px; }
+::-webkit-scrollbar-track         { background: transparent; }
+::-webkit-scrollbar-thumb         { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover   { background: var(--accent-dim); }
